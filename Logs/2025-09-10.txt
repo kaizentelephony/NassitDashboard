@@ -1,0 +1,11 @@
+10-09-2025 12:26:02: *************** GET Login page ***************
+10-09-2025 12:26:03: Login action started
+10-09-2025 12:27:05: *************** POST Login page ***************
+10-09-2025 12:27:05:  your user name is correct 
+10-09-2025 12:27:05: *************** POST Index page ***************
+10-09-2025 12:27:10: Enrollment success count 13
+10-09-2025 12:27:10: Enrollment success count 0
+10-09-2025 12:27:10: Verification success count 9
+10-09-2025 12:27:10: Verification success count 34
+10-09-2025 12:27:19: ******************** GET TransferTable ********************
+10-09-2025 12:27:19: Transfer table list success. Records: 245
